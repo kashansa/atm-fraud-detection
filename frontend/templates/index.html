@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ATM Fraud Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="box">
+    <h2>ATM Fraud Detection</h2>
+
+    <input id="amount" placeholder="Transaction Amount">
+    <input id="distance" placeholder="ATM Distance (km)">
+    <input id="count" placeholder="Daily Transaction Count">
+
+    <select id="foreign">
+        <option value="0">Local Transaction</option>
+        <option value="1">Foreign Transaction</option>
+    </select>
+
+    <select id="model">
+        <option value="nb">Naive Bayes</option>
+        <option value="lr">Logistic Regression</option>
+        <option value="svm">SVM</option>
+    </select>
+
+    <button onclick="checkFraud()">Check</button>
+
+    <p id="result"></p>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
